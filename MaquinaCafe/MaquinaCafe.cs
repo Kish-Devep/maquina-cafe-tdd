@@ -6,6 +6,8 @@ namespace MaquinaCafe
         Mediano,
         Grande
     }
+
+    // Clase que simula el comportamiento de la máquina dispensadora de café.
     public class Dispensador
     {
 
